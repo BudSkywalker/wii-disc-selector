@@ -11,12 +11,16 @@
 #include "headers/BackyardBaseball10_png.h"
 #include "headers/BackyardFootball_png.h"
 #include "headers/BackyardSportsSandlotSluggers_png.h"
+#include "headers/CarnivalGames_png.h"
 #include "headers/CastlevaniaJudgment_png.h"
+#include "headers/CookingMamaCookOff_png.h"
+#include "headers/CookingMamaWorldKitchen_png.h"
 #include "headers/CursedMountain_png.h"
 #include "headers/Cursor_png.h"
 #include "headers/DanceDanceRevolutionII_png.h"
 #include "headers/DanceDanceRevolution_png.h"
 #include "headers/DisneyEpicMickey_png.h"
+#include "headers/DokaponKingdom_png.h"
 #include "headers/DonkeyKongBarrelBlast_png.h"
 #include "headers/DragonBallZBudokaiTenkaichi3_png.h"
 #include "headers/EndlessOceanBlueWorld_png.h"
@@ -39,6 +43,7 @@
 #include "headers/KirbysEpicYarn_png.h"
 #include "headers/KirbysReturnToDreamLand_png.h"
 #include "headers/LegendOfZeldaSkywardSword_png.h"
+#include "headers/LegendOfZeldaTwilightPrincess_png.h"
 #include "headers/LEGOHarryPotterYears14_png.h"
 #include "headers/LEGOHarryPotterYears57_png.h"
 #include "headers/LEGOIndianaJones2TheAdventureContinues_png.h"
@@ -63,10 +68,14 @@
 #include "headers/Okami_png.h"
 #include "headers/PandorasTower_png.h"
 #include "headers/Pikmin2_png.h"
+#include "headers/Pikmin_png.h"
+#include "headers/PokemonBattleRevolution_png.h"
 #include "headers/PunchOut_png.h"
 #include "headers/RaymanRavingRabbids2_png.h"
 #include "headers/RaymanRavingRabbids_png.h"
+#include "headers/RecRoomGames_png.h"
 #include "headers/RedSteel2_png.h"
+#include "headers/RedSteel_png.h"
 #include "headers/ResidentEvil4_png.h"
 #include "headers/ResidentEvilTheDarksideChronicles_png.h"
 #include "headers/ResidentEvilTheUmbrellaChronicles_png.h"
@@ -116,12 +125,16 @@ static const EmbeddedAsset embeddedAssets[] =
     { "BackyardBaseball10.png", BackyardBaseball10_png, sizeof(BackyardBaseball10_png) },
     { "BackyardFootball.png", BackyardFootball_png, sizeof(BackyardFootball_png) },
     { "BackyardSportsSandlotSluggers.png", BackyardSportsSandlotSluggers_png, sizeof(BackyardSportsSandlotSluggers_png) },
+    { "CarnivalGames.png", CarnivalGames_png, sizeof(CarnivalGames_png) },
     { "CastlevaniaJudgment.png", CastlevaniaJudgment_png, sizeof(CastlevaniaJudgment_png) },
+    { "CookingMamaCookOff.png", CookingMamaCookOff_png, sizeof(CookingMamaCookOff_png) },
+    { "CookingMamaWorldKitchen.png", CookingMamaWorldKitchen_png, sizeof(CookingMamaWorldKitchen_png) },
     { "CursedMountain.png", CursedMountain_png, sizeof(CursedMountain_png) },
     { "Cursor.png", Cursor_png, sizeof(Cursor_png) },
     { "DanceDanceRevolutionII.png", DanceDanceRevolutionII_png, sizeof(DanceDanceRevolutionII_png) },
     { "DanceDanceRevolution.png", DanceDanceRevolution_png, sizeof(DanceDanceRevolution_png) },
     { "DisneyEpicMickey.png", DisneyEpicMickey_png, sizeof(DisneyEpicMickey_png) },
+    { "DokaponKingdom.png", DokaponKingdom_png, sizeof(DokaponKingdom_png) },
     { "DonkeyKongBarrelBlast.png", DonkeyKongBarrelBlast_png, sizeof(DonkeyKongBarrelBlast_png) },
     { "DragonBallZBudokaiTenkaichi3.png", DragonBallZBudokaiTenkaichi3_png, sizeof(DragonBallZBudokaiTenkaichi3_png) },
     { "EndlessOceanBlueWorld.png", EndlessOceanBlueWorld_png, sizeof(EndlessOceanBlueWorld_png) },
@@ -144,6 +157,7 @@ static const EmbeddedAsset embeddedAssets[] =
     { "KirbysEpicYarn.png", KirbysEpicYarn_png, sizeof(KirbysEpicYarn_png) },
     { "KirbysReturnToDreamLand.png", KirbysReturnToDreamLand_png, sizeof(KirbysReturnToDreamLand_png) },
     { "LegendOfZeldaSkywardSword.png", LegendOfZeldaSkywardSword_png, sizeof(LegendOfZeldaSkywardSword_png) },
+    { "LegendOfZeldaTwilightPrincess.png", LegendOfZeldaTwilightPrincess_png, sizeof(LegendOfZeldaTwilightPrincess_png) },
     { "LEGOHarryPotterYears14.png", LEGOHarryPotterYears14_png, sizeof(LEGOHarryPotterYears14_png) },
     { "LEGOHarryPotterYears57.png", LEGOHarryPotterYears57_png, sizeof(LEGOHarryPotterYears57_png) },
     { "LEGOIndianaJones2TheAdventureContinues.png", LEGOIndianaJones2TheAdventureContinues_png, sizeof(LEGOIndianaJones2TheAdventureContinues_png) },
@@ -168,10 +182,14 @@ static const EmbeddedAsset embeddedAssets[] =
     { "Okami.png", Okami_png, sizeof(Okami_png) },
     { "PandorasTower.png", PandorasTower_png, sizeof(PandorasTower_png) },
     { "Pikmin2.png", Pikmin2_png, sizeof(Pikmin2_png) },
+    { "Pikmin.png", Pikmin_png, sizeof(Pikmin_png) },
+    { "PokemonBattleRevolution.png", PokemonBattleRevolution_png, sizeof(PokemonBattleRevolution_png) },
     { "PunchOut.png", PunchOut_png, sizeof(PunchOut_png) },
     { "RaymanRavingRabbids2.png", RaymanRavingRabbids2_png, sizeof(RaymanRavingRabbids2_png) },
     { "RaymanRavingRabbids.png", RaymanRavingRabbids_png, sizeof(RaymanRavingRabbids_png) },
+    { "RecRoomGames.png", RecRoomGames_png, sizeof(RecRoomGames_png) },
     { "RedSteel2.png", RedSteel2_png, sizeof(RedSteel2_png) },
+    { "RedSteel.png", RedSteel_png, sizeof(RedSteel_png) },
     { "ResidentEvil4.png", ResidentEvil4_png, sizeof(ResidentEvil4_png) },
     { "ResidentEvilTheDarksideChronicles.png", ResidentEvilTheDarksideChronicles_png, sizeof(ResidentEvilTheDarksideChronicles_png) },
     { "ResidentEvilTheUmbrellaChronicles.png", ResidentEvilTheUmbrellaChronicles_png, sizeof(ResidentEvilTheUmbrellaChronicles_png) },
@@ -222,31 +240,35 @@ static inline const EmbeddedAsset *findEmbeddedAsset(const char *name)
 
 const char embeddedGamesInfo[] =
     "Wii Sports + Wii Sports Resort|WiiSportsPlusWiiSportsResort.wbfs|WiiSportsPlusWiiSportsResort.png\n"
-    "Wii Play|WiiPlay.iso|WiiPlay.png\n"
-    "Mario Kart Wii|MarioKartWii.iso|MarioKartWii.png\n"
+    "Wii Play|WiiPlay.wbfs|WiiPlay.png\n"
+    "Mario Kart Wii|MarioKartWii.wbfs|MarioKartWii.png\n"
     "New! Super Mario Bros. Wii|SuperMarioBrosWii.wbfs|SuperMarioBrosWii.png\n"
     "LEGO Star Wars III - The Clone Wars|LEGOStarWarsIIITheCloneWars.wbfs|LEGOStarWarsIIITheCloneWars.png\n"
     "LEGO The Lord of the Rings|LEGOTheLordOfTheRings.wbfs|LEGOTheLordOfTheRings.png\n"
-    "Fortune Street|FortuneStreet.iso|FortuneStreet.png\n"
-    "Wii Party|WiiParty.iso|WiiParty.png\n"
+    "Fortune Street|FortuneStreet.wbfs|FortuneStreet.png\n"
+    "Wii Party|WiiParty.wbfs|WiiParty.png\n"
     "Angry Birds Trilogy|AngryBirdsTrilogy.wbfs|AngryBirdsTrilogy.png\n"
-    "Animal Crossing|AnimalCrossing.iso|AnimalCrossing.png\n"
+    "Animal Crossing|AnimalCrossing.wbfs|AnimalCrossing.png\n"
     "Backyard Baseball '10|BackyardBaseball10.wbfs|BackyardBaseball10.png\n"
     "Backyard Football|BackyardFootball.wbfs|BackyardFootball.png\n"
     "Backyard Sports - Sandlot Sluggers|BackyardSportsSandlotSluggers.wbfs|BackyardSportsSandlotSluggers.png\n"
-    "Castlevania Judgment|CastlevaniaJudgment.iso|CastlevaniaJudgment.png\n"
-    "Cursed Mountain|CursedMountain.iso|CursedMountain.png\n"
+    "Carnival Games|CarnivalGames.wbfs|CarnivalGames.png\n"
+    "Castlevania Judgment|CastlevaniaJudgment.wbfs|CastlevaniaJudgment.png\n"
+    "Cooking Mama - Cook Off|CookingMamaCookOff.wbfs|CookingMamaCookOff.png\n"
+    "Cooking Mama - World Kitchen|CookingMamaWorldKitchen.wbfs|CookingMamaWorldKitchen.png\n"
+    "Cursed Mountain|CursedMountain.wbfs|CursedMountain.png\n"
     "Dance Dance Revolution|DanceDanceRevolution.wbfs|DanceDanceRevolution.png\n"
     "Dance Dance Revolution II|DanceDanceRevolutionII.wbfs|DanceDanceRevolutionII.png\n"
-    "Disney Epic Mickey|DisneyEpicMickey.iso|DisneyEpicMickey.png\n"
-    "Donkey Kong Barrel Blast|DonkeyKongBarrelBlast.iso|DonkeyKongBarrelBlast.png\n"
-    "Dragon Ball Z - Budokai Tenkaichi 3|DragonBallZBudokaiTenkaichi3.iso|DragonBallZBudokaiTenkaichi3.png\n"
-    "Endless Ocean Blue World|EndlessOceanBlueWorld.iso|EndlessOceanBlueWorld.png\n"
-    "Fishing Master World Tour|FishingMasterWorldTour.iso|FishingMasterWorldTour.png\n"
-    "Fishing Resort|FishingResort.iso|FishingResort.png\n"
-    "Go Vacation|GoVacation.iso|GoVacation.png\n"
-    "House of the Dead - Overkill|HouseOfTheDead1Overkill.iso|HouseOfTheDead1Overkill.png\n"
-    "House of the Dead 2 & 3 - Return|HouseOfTheDead2and3Return.iso|HouseOfTheDead2and3Return.png\n"
+    "Disney Epic Mickey|DisneyEpicMickey.wbfs|DisneyEpicMickey.png\n"
+    "Dokapon Kingdom|DokaponKingdom.wbfs|DokaponKingdom.png\n"
+    "Donkey Kong Barrel Blast|DonkeyKongBarrelBlast.wbfs|DonkeyKongBarrelBlast.png\n"
+    "Dragon Ball Z - Budokai Tenkaichi 3|DragonBallZBudokaiTenkaichi3.wbfs|DragonBallZBudokaiTenkaichi3.png\n"
+    "Endless Ocean Blue World|EndlessOceanBlueWorld.wbfs|EndlessOceanBlueWorld.png\n"
+    "Fishing Master World Tour|FishingMasterWorldTour.wbfs|FishingMasterWorldTour.png\n"
+    "Fishing Resort|FishingResort.wbfs|FishingResort.png\n"
+    "Go Vacation|GoVacation.wbfs|GoVacation.png\n"
+    "House of the Dead - Overkill|HouseOfTheDead1Overkill.wbfs|HouseOfTheDead1Overkill.png\n"
+    "House of the Dead 2 & 3 - Return|HouseOfTheDead2and3Return.wbfs|HouseOfTheDead2and3Return.png\n"
     "Just Dance|JustDance.wbfs|JustDance.png\n"
     "Just Dance 2|JustDance2.wbfs|JustDance2.png\n"
     "Just Dance 3|JustDance3.wbfs|JustDance3.png\n"
@@ -256,59 +278,64 @@ const char embeddedGamesInfo[] =
     "Just Dance - Disney Party 2|JustDanceDisneyParty2.wbfs|JustDanceDisneyParty2.png\n"
     "Just Dance - Greatest Hits|JustDanceGreatestHits.wbfs|JustDanceGreatestHits.png\n"
     "Just Dance - Summer Party|JustDanceSummerParty.wbfs|JustDanceSummerParty.png\n"
-    "Kirby's Dream Collection|KirbysDreamCollection.iso|KirbysDreamCollection.png\n"
-    "Kirby's Epic Yarn|KirbysEpicYarn.iso|KirbysEpicYarn.png\n"
-    "Kirby's Return to Dream Land|KirbysReturnToDreamLand.iso|KirbysReturnToDreamLand.png\n"
-    "The Legend Of Zelda - Skyward Sword|LegendOfZeldaSkywardSword.iso|LegendOfZeldaSkywardSword.png\n"
+    "Kirby's Dream Collection|KirbysDreamCollection.wbfs|KirbysDreamCollection.png\n"
+    "Kirby's Epic Yarn|KirbysEpicYarn.wbfs|KirbysEpicYarn.png\n"
+    "Kirby's Return to Dream Land|KirbysReturnToDreamLandCook Off.wbfs|KirbysReturnToDreamLand.png\n"
+    "The Legend Of Zelda - Skyward Sword|LegendOfZeldaSkywardSword.wbfs|LegendOfZeldaSkywardSword.png\n"
+    "The Legend Of Zelda - Twilight Princess|LegendOfZeldaTwilightPrincess.wbfs|LegendOfZeldaTwilightPrincess.png\n"
     "LEGO Harry Potter - Years 1-4|LEGOHarryPotterYears14.wbfs|LEGOHarryPotterYears14.png\n"
     "LEGO Harry Potter - Years 5-7|LEGOHarryPotterYears57.wbfs|LEGOHarryPotterYears57.png\n"
     "LEGO Indiana Jones - The Original Adventures|LEGOIndianaJonesTheOriginalAdventures.wbfs|LEGOIndianaJonesTheOriginalAdventures.png\n"
     "LEGO Indiana Jones 2 - The Adventure Continues|LEGOIndianaJones2TheAdventureContinues.wbfs|LEGOIndianaJones2TheAdventureContinues.png\n"
     "LEGO Pirates of the Caribbean|LEGOPiratesOfTheCaribbean.wbfs|LEGOPiratesOfTheCaribbean.png\n"
     "LEGO Star Wars - The Complete Saga|LEGOStarWarsTheCompleteSaga.wbfs|LEGOStarWarsTheCompleteSaga.png\n"
-    "Mario Party 8|MarioParty8.iso|MarioParty8.png\n"
-    "Mario Party 9|MarioParty9.iso|MarioParty9.png\n"
-    "Mario Sports Mix|MarioSportsMix.iso|MarioSportsMix.png\n"
-    "Mario Strikers Charged|MarioStrikersCharged.iso|MarioStrikersCharged.png\n"
-    "Mario Super Sluggers|MarioSuperSluggers.iso|MarioSuperSluggers.png\n"
-    "Metroid Other M|MetroidOtherM.iso|MetroidOtherM.png\n"
-    "Metroid Prime - Trilogy|MetroidPrimeTrilogy.iso|MetroidPrimeTrilogy.png\n"
-    "Metroid Prime 3 - Corruption|MetroidPrime3Corruption.iso|MetroidPrime3Corruption.png\n"
-    "Monster Hunter Tri|MonsterHunterTri.iso|MonsterHunterTri.png\n"
-    "Nights Journey of Dreams|NightsJourneyOfDreams.iso|NightsJourneyOfDreams.png\n"
-    "No More Heroes|NoMoreHeroes.iso|NoMoreHeroes.png\n"
-    "No More Heroes 2 - Desperate Struggle|NoMoreHeroes2DesperateStruggle.iso|NoMoreHeroes2DesperateStruggle.png\n"
-    "Okami|Okami.iso|Okami.png\n"
-    "Pandora's Tower|PandorasTower.iso|PandorasTower.png\n"
-    "Pikmin 2|Pikmin2.iso|Pikmin2.png\n"
-    "Punch-Out!!|PunchOut.iso|PunchOut.png\n"
-    "Rayman's Raving Rabbids|RaymanRavingRabbids.iso|RaymanRavingRabbids.png\n"
-    "Rayman's Raving Rabbids 2|RaymanRavingRabbids2.iso|RaymanRavingRabbids2.png\n"
-    "Red Steel 2|RedSteel2.iso|RedSteel2.png\n"
-    "Resident Evil 4|ResidentEvil4.iso|ResidentEvil4.png\n"
-    "Resident Evil: The Darkside Chronicles|ResidentEvilTheDarksideChronicles.iso|ResidentEvilTheDarksideChronicles.png\n"
-    "Resident Evil: The Umbrella Chronicles|ResidentEvilTheUmbrellaChronicles.iso|ResidentEvilTheUmbrellaChronicles.png\n"
-    "Rhythm Heaven Fever|RhythmHeavenFever.iso|RhythmHeavenFever.png\n"
-    "Rodea: The Sky Soldier|RodeaTheSkySoldier.iso|RodeaTheSkySoldier.png\n"
-    "Sonic & Sega: All Stars Racing|SonicAndSegaAllStarsRacing.iso|SonicAndSegaAllStarsRacing.png\n"
-    "Sonic and the Black Knight|SonicAndTheBlackKnight.iso|SonicAndTheBlackKnight.png\n"
-    "Sonic: Colors|SonicColors.iso|SonicColors.png\n"
-    "Sonic: Unleashed|SonicUnleashed.iso|SonicUnleashed.png\n"
-    "Speed Racer|SpeedRacer.iso|SpeedRacer.png\n"
-    "Spider-Man 3|SpiderMan3.iso|SpiderMan3.png\n"
-    "Spider-Man: Edge of Time|SpiderManEdgeOfTime.iso|SpiderManEdgeOfTime.png\n"
-    "Spider-Man: Friend or Foe|SpiderManFriendOrFoe.iso|SpiderManFriendOrFoe.png\n"
-    "Spider-Man: Shattered Dimensions|SpiderManShatteredDimensions.iso|SpiderManShatteredDimensions.png\n"
-    "Spider-Man: Web of Shadows|SpiderManWebOfShadows.iso|SpiderManWebOfShadows.png\n"
-    "Star Wars: The Clone Wars: Lightsaber Duels|StarWarsTheCloneWarsLightsaberDuels.iso|StarWarsTheCloneWarsLightsaberDuels.png\n"
-    "Star Wars: The Clone Wars: Republic Heroes|StarWarsTheCloneWarsRepublicHeroes.iso|StarWarsTheCloneWarsRepublicHeroes.png\n"
-    "Star Wars: The Force Unleashed|StarWarsTheForceUnleashed.iso|StarWarsTheForceUnleashed.png\n"
-    "Star Wars: The Force Unleashed II|StarWarsTheForceUnleashedII.iso|StarWarsTheForceUnleashedII.png\n"
+    "Mario Party 8|MarioParty8.wbfs|MarioParty8.png\n"
+    "Mario Party 9|MarioParty9.wbfs|MarioParty9.png\n"
+    "Mario Sports Mix|MarioSportsMix.wbfs|MarioSportsMix.png\n"
+    "Mario Strikers Charged|MarioStrikersCharged.wbfs|MarioStrikersCharged.png\n"
+    "Mario Super Sluggers|MarioSuperSluggers.wbfs|MarioSuperSluggers.png\n"
+    "Metroid Other M|MetroidOtherM.wbfs|MetroidOtherM.png\n"
+    "Metroid Prime - Trilogy|MetroidPrimeTrilogy.wbfs|MetroidPrimeTrilogy.png\n"
+    "Metroid Prime 3 - Corruption|MetroidPrime3Corruption.wbfs|MetroidPrime3Corruption.png\n"
+    "Monster Hunter Tri|MonsterHunterTri.wbfs|MonsterHunterTri.png\n"
+    "Nights Journey of Dreams|NightsJourneyOfDreams.wbfs|NightsJourneyOfDreams.png\n"
+    "No More Heroes|NoMoreHeroes.wbfs|NoMoreHeroes.png\n"
+    "No More Heroes 2 - Desperate Struggle|NoMoreHeroes2DesperateStruggle.wbfs|NoMoreHeroes2DesperateStruggle.png\n"
+    "Okami|Okami.wbfs|Okami.png\n"
+    "Pandora's Tower|PandorasTower.wbfs|PandorasTower.png\n"
+    "Pikmin|Pikmin.wbfs|Pikmin.png\n"
+    "Pikmin 2|Pikmin2.wbfs|Pikmin2.png\n"
+    "Pokemon Battle Revolution|PokemonBattleRevolution.wbfs|PokemonBattleRevolution.png\n"
+    "Punch-Out!!|PunchOut.wbfs|PunchOut.png\n"
+    "Rayman's Raving Rabbids|RaymanRavingRabbids.wbfs|RaymanRavingRabbids.png\n"
+    "Rayman's Raving Rabbids 2|RaymanRavingRabbids2.wbfs|RaymanRavingRabbids2.png\n"
+    "Rec Room Games|RecRoomGames.wbfs|RecRoomGames.png\n"
+    "Red Steel|RedSteel.wbfs|RedSteel.png\n"
+    "Red Steel 2|RedSteel2.wbfs|RedSteel2.png\n"
+    "Resident Evil 4|ResidentEvil4.wbfs|ResidentEvil4.png\n"
+    "Resident Evil: The Darkside Chronicles|ResidentEvilTheDarksideChronicles.wbfs|ResidentEvilTheDarksideChronicles.png\n"
+    "Resident Evil: The Umbrella Chronicles|ResidentEvilTheUmbrellaChronicles.wbfs|ResidentEvilTheUmbrellaChronicles.png\n"
+    "Rhythm Heaven Fever|RhythmHeavenFever.wbfs|RhythmHeavenFever.png\n"
+    "Rodea: The Sky Soldier|RodeaTheSkySoldier.wbfs|RodeaTheSkySoldier.png\n"
+    "Sonic & Sega: All Stars Racing|SonicAndSegaAllStarsRacing.wbfs|SonicAndSegaAllStarsRacing.png\n"
+    "Sonic and the Black Knight|SonicAndTheBlackKnight.wbfs|SonicAndTheBlackKnight.png\n"
+    "Sonic: Colors|SonicColors.wbfs|SonicColors.png\n"
+    "Sonic: Unleashed|SonicUnleashed.wbfs|SonicUnleashed.png\n"
+    "Speed Racer|SpeedRacer.wbfs|SpeedRacer.png\n"
+    "Spider-Man 3|SpiderMan3.wbfs|SpiderMan3.png\n"
+    "Spider-Man: Edge of Time|SpiderManEdgeOfTime.wbfs|SpiderManEdgeOfTime.png\n"
+    "Spider-Man: Friend or Foe|SpiderManFriendOrFoe.wbfs|SpiderManFriendOrFoe.png\n"
+    "Spider-Man: Shattered Dimensions|SpiderManShatteredDimensions.wbfs|SpiderManShatteredDimensions.png\n"
+    "Spider-Man: Web of Shadows|SpiderManWebOfShadows.wbfs|SpiderManWebOfShadows.png\n"
+    "Star Wars: The Clone Wars: Lightsaber Duels|StarWarsTheCloneWarsLightsaberDuels.wbfs|StarWarsTheCloneWarsLightsaberDuels.png\n"
+    "Star Wars: The Clone Wars: Republic Heroes|StarWarsTheCloneWarsRepublicHeroes.wbfs|StarWarsTheCloneWarsRepublicHeroes.png\n"
+    "Star Wars: The Force Unleashed|StarWarsTheForceUnleashed.wbfs|StarWarsTheForceUnleashed.png\n"
+    "Star Wars: The Force Unleashed II|StarWarsTheForceUnleashedII.wbfs|StarWarsTheForceUnleashedII.png\n"
     "Super Smash Bros. Brawl|SuperSmashBrosBrawl.wbfs|SuperSmashBrosBrawl.png\n"
-    "Super Mario All Stars|SuperMarioAllStars.iso|SuperMarioAllStars.png\n"
-    "Super Mario Galaxy|SuperMarioGalaxy.iso|SuperMarioGalaxy.png\n"
-    "Super Mario Galaxy 2|SuperMarioGalaxy2.iso|SuperMarioGalaxy2.png\n"
-    "Super Paper Mario|SuperPaperMario.iso|SuperPaperMario.png\n"
+    "Super Mario All Stars|SuperMarioAllStars.wbfs|SuperMarioAllStars.png\n"
+    "Super Mario Galaxy|SuperMarioGalaxy.wbfs|SuperMarioGalaxy.png\n"
+    "Super Mario Galaxy 2|SuperMarioGalaxy2.wbfs|SuperMarioGalaxy2.png\n"
+    "Super Paper Mario|SuperPaperMario.wbfs|SuperPaperMario.png\n"
     "Tetris Party Deluxe|TetrisPartyDeluxe.wbfs|TetrisPartyDeluxe.png\n"
     "Wheel of Fortune|WheelOfFortune.wbfs|WheelOfFortune.png\n"
     "We Ski & Snowboard|WeSkiAndSnowboard.wbfs|WeSkiAndSnowboard.png\n";
